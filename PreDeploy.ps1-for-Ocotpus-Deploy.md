@@ -25,3 +25,5 @@ Include Transformer related files to the nuspec:
     <file src="..\.transformer\" target=".transformer" />
 
 **Attention:** for `nuget pack` you have to use `-NoDefaultExcludes` because the .transformer folder starts with a .!
+
+Youse a variable named `transformer.masterkey` in Octopus Deploy to decrypt encrypted values.
